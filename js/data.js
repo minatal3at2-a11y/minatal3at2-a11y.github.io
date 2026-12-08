@@ -7,7 +7,7 @@
 window.PORTFOLIO_DATA = {
   profile: {
     brandMark: "MT.",
-    email: "mina.tal3at@example.com",
+    email: "minatal3at2@gmail.com",
     location: {
       ar: "القاهرة، مصر",
       en: "Cairo, Egypt"
@@ -18,8 +18,7 @@ window.PORTFOLIO_DATA = {
     },
     socials: [
       { name: "GitHub", url: "https://github.com/minatal3at2-a11y", icon: "github" },
-      { name: "LinkedIn", url: "https://linkedin.com/", icon: "linkedin" },
-      { name: "X / Twitter", url: "https://x.com/", icon: "twitter" }
+      { name: "LinkedIn", url: "https://www.linkedin.com/in/mina-tal3at-0808483b7", icon: "linkedin" }
     ]
   },
 
@@ -37,21 +36,21 @@ window.PORTFOLIO_DATA = {
         greeting: "أهلاً بك، أنا",
         name: "مينا طلعت",
         roles: [
-          "مطور برمجيات متكامل (Full-Stack)",
-          "مطور تطبيقات ويب وموبايل",
-          "مصمم تجارب تفاعلية ورسوميات ثلاثية الأبعاد"
+          "طالب نظم معلومات إدارية",
+          "بابني تطبيقات ويب وألعاب بالمتصفح",
+          "بتعلم بايثون وقواعد البيانات"
         ],
         summary:
-          "أصمّم وأبني منتجات رقمية هادئة، سريعة، ومرتبة — تجمع بين هندسة البرمجيات الدقيقة وتفاصيل التفاعل السلسة على الويب، الموبايل، وسطح المكتب.",
+          "بابني تطبيقات ويب وألعاب بالمتصفح، وبستخدم أدوات الذكاء الاصطناعي عشان أحوّل الأفكار لشغل حقيقي. بدرس نظم معلومات إدارية، وبكمّل طريقي في بايثون وقواعد البيانات.",
         ctaPrimary: "استعرض أعمالي",
         ctaSecondary: "تواصل معي",
         cardTitle: "ملف المطور",
         cardStatus: "تركيز حالي",
-        cardFocus: "بناء واجهات وتطبيقات عالية الأداء",
+        cardFocus: "تطبيقات ويب وألعاب بالمتصفح",
         stats: [
-          { value: "3+", label: "سنوات خبرة" },
-          { value: "18+", label: "مشروع مكتمل" },
-          { value: "99%", label: "اهتمام بالتفاصيل" }
+          { value: "2", label: "مشروع منشور" },
+          { value: "MIS", label: "التخصص" },
+          { value: "2027", label: "التخرج" }
         ]
       },
       about: {
@@ -60,22 +59,13 @@ window.PORTFOLIO_DATA = {
         lead:
           "أؤمن بأن البرمجيات الممتازة لا تحتاج إلى ضجيج بصري؛ بل إلى بنية نظيفة، أداء سريع، وتفاعلات طبيعية تخدم المستخدم بذكاء.",
         paragraphs: [
-          "أعمل على تطوير تطبيقات الويب الحديثة، تطبيقات الموبايل متعددة المنصات بـ Flutter، وتطبيقات سطح المكتب التفاعلية، مع شغف خاص ببناء محركات الألعاب الخفيفة وتجارب الـ WebGL وواجهات المستخدم السلسة.",
-          "أهتم طوال دورة التطوير بنظافة الكود، قابلية الصيانة، ودعم اللغتين العربية والإنجليزية بنفس المستوى من الاتقان البصري."
+          "بطوّر تطبيقات ويب وألعاب بالمتصفح، وبتعلم بايثون وقواعد البيانات ضمن خطة واضحة لحد التخرج.",
+          "بستخدم أدوات الذكاء الاصطناعي في الشغل، وبحاول أفهم اللي بيحصل جوه الكود مش بس أطلب وأستلم. كل مشروع بيكبر معايا: أول نسخة بتبقى بسيطة، وبعدها بضيف حاجة جديدة كل مرة."
         ],
         highlights: [
-          {
-            title: "هندسة نظيفة",
-            desc: "كود منظم وقابل للتوسع يسهل تطويره وصيانته."
-          },
-          {
-            title: "تفاعل هادئ ومدروس",
-            desc: "حركات ناعمة واستجابة فورية لكل لمسة وضغطة."
-          },
-          {
-            title: "تعدد المنصات",
-            desc: "حلول متكاملة تعمل على الويب، أندرويد، وسطح المكتب."
-          }
+          { title: "تعلّم مستمر", desc: "ببدأ من الأساسيات وبكبّر المشروع خطوة خطوة." },
+          { title: "واجهة مرتبة", desc: "بحب الشكل يبقى نضيف وسريع وواضح على الموبايل." },
+          { title: "شغل تقدر تجربه", desc: "مشاريع منشورة تقدر تفتحها وتجربها بنفسك." }
         ]
       },
       skills: {
@@ -85,33 +75,29 @@ window.PORTFOLIO_DATA = {
         groups: [
           {
             id: "web",
-            title: "تطوير الويب والواجهات",
+            title: "تطوير الويب",
             items: [
-              { name: "HTML5 / CSS3", level: "متقدم", note: "تصميم متجاوب، CSS Grid/Flex، ودعم RTL/LTR احترافي" },
-              { name: "JavaScript (ES6+)", level: "متقدم", note: "بناء تفاعلات سلسة وإدارة الحالة بدون تعقيد" },
-              { name: "TypeScript", level: "متقدم", note: "كتابة شيفرة آمنة الأنواع للمشاريع متوسطة وكبيرة الحجم" },
-              { name: "React / Next.js", level: "متقدم", note: "بناء واجهات SPA و SSR سريعة ومنظمة" },
-              { name: "PWA & Service Workers", level: "متقدم", note: "تطبيقات ويب تعمل بدون إنترنت وقابلة للتثبيت" }
+              { name: "HTML5 / CSS3", level: "متوسط", note: "بناء صفحات متجاوبة ودعم العربية والإنجليزية" },
+              { name: "JavaScript (ES6+)", level: "مبتدئ", note: "تفاعلات أساسية وتعديل على أكواد المشاريع" },
+              { name: "Git & GitHub", level: "مبتدئ", note: "رفع المشاريع ونشر الموقع على GitHub Pages" }
             ]
           },
           {
-            id: "mobile",
-            title: "الموبايل وسطح المكتب",
+            id: "prog",
+            title: "البرمجة وقواعد البيانات",
             items: [
-              { name: "Flutter & Dart", level: "متقدم", note: "تطبيقات موبايل وسطح مكتب بواجهة واحدة سلسة" },
-              { name: "Python", level: "متقدم", note: "بناء خوادم REST API وأدوات أتمتة وتطبيقات سطح مكتب" },
-              { name: "C# / .NET", level: "متوسط", note: "بناء مشغّلات ومثبّتات تطبيقات ويندوز" },
-              { name: "Android Packaging", level: "متوسط", note: "تهيئة التطبيقات والألعاب للعمل على أجهزة أندرويد" }
+              { name: "Python", level: "مبتدئ", note: "المتغيرات، الشروط، الحلقات، القوائم" },
+              { name: "SQL", level: "بتعلمها", note: "الخطوة الجاية بعد بايثون" },
+              { name: "Microsoft Excel", level: "مبتدئ", note: "جداول ودوال أساسية" }
             ]
           },
           {
-            id: "interactive",
-            title: "الرسوميات والتفاعل",
+            id: "ai",
+            title: "أدوات الذكاء الاصطناعي",
             items: [
-              { name: "Three.js & WebGL", level: "متقدم", note: "مشاهد ثلاثية الأبعاد، إضاءة، وكاميرات متعددة" },
-              { name: "HTML5 Canvas", level: "متقدم", note: "أنظمة جسيمات وحلقات رسم 60 إطاراً في الثانية" },
-              { name: "Web Audio API", level: "متقدم", note: "توليد مؤثرات صوتية تفاعلية برمجياً دون ملفات ثقيلة" },
-              { name: "UI Motion Design", level: "متقدم", note: "تحريك مدروس يراعي راحة العين والأداء" }
+              { name: "Google AI Studio", level: "متوسط", note: "بناء وتعديل لعبة سباق ثلاثية الأبعاد بالمتصفح" },
+              { name: "Google Antigravity", level: "مبتدئ", note: "بناء الموقع ده من الصفر" },
+              { name: "Prompt Engineering", level: "متوسط", note: "وصف المطلوب بدقة ومراجعة الناتج خطوة بخطوة" }
             ]
           }
         ]
@@ -123,7 +109,7 @@ window.PORTFOLIO_DATA = {
         filters: [
           { id: "all", label: "الكل" },
           { id: "web", label: "ويب و PWA" },
-          { id: "mobile", label: "موبايل وسطح مكتب" },
+          { id: "mobile", label: "موبايل" },
           { id: "games", label: "ثلاثي الأبعاد وألعاب" }
         ],
         viewDetails: "تفاصيل المشروع",
@@ -138,25 +124,25 @@ window.PORTFOLIO_DATA = {
         title: "خطوات عملية في بناء البرمجيات",
         items: [
           {
-            period: "2025 — الآن",
-            role: "مطور برمجيات مستقل (Full-Stack & Mobile)",
-            place: "عمل حر ومشاريع خاصة",
+            period: "2023 — الآن",
+            role: "طالب نظم معلومات إدارية",
+            place: "معهد الألسن العالي — القاهرة",
             summary:
-              "تطوير تطبيقات ويب تفاعلية ومشاريع متعددة المنصات تجمع بين Python و JavaScript و Flutter مع تركيز خاص على جودة التجربة البصرية."
+              "بدرس نظم المعلومات الإدارية، وبدأت أطبّق اللي بتعلمه على مشاريع حقيقية بدل ما أفضل نظري بس."
           },
           {
-            period: "2024 — 2025",
-            role: "مطور تطبيقات الويب التفاعلية و PWA",
-            place: "مشاريع هندسية وتطبيقات متصفح",
+            period: "2026",
+            role: "أول مشروع منشور — City Rush",
+            place: "مشروع شخصي",
             summary:
-              "بناء تطبيقات تعمل دون اتصال عبر Service Workers وتطوير محركات ألعاب خفيفة باستخدام Canvas و Three.js و Web Audio API."
+              "لعبة سباق ثلاثية الأبعاد بتشتغل من المتصفح على الموبايل والكمبيوتر، بنيتها وطوّرتها بأدوات الذكاء الاصطناعي وبتضيف عليها كل فترة."
           },
           {
-            period: "2023 — 2024",
-            role: "بناء الأساسيات وتطبيقات سطح المكتب",
-            place: "تطوير أنظمة محلية وأدوات مساعدة",
+            period: "2026 — الآن",
+            role: "بتعلم بايثون وقواعد البيانات",
+            place: "تعلم ذاتي",
             summary:
-              "تصميم برمجيات سطح مكتب بـ Python و C# مع واجهات واضحة وهيكلة بيانات محلية سريعة."
+              "بدأت بأساسيات بايثون (المتغيرات، الشروط، الحلقات، القوائم)، والخطوة الجاية SQL، مع خطة واضحة لحد التخرج."
           }
         ]
       },
@@ -176,8 +162,8 @@ window.PORTFOLIO_DATA = {
           messagePlaceholder: "أخبرني باختصار عن مشروعك أو استفسارك...",
           submit: "إرسال الرسالة",
           sending: "جارٍ الإرسال...",
-          sentTitle: "تم استلام رسالتك!",
-          sentDesc: "شكراً لتواصلك، سأرد عليك في أقرب وقت ممكن.",
+          sentTitle: "خطوة واحدة كمان",
+          sentDesc: "فتحنا لك الرسالة جاهزة في برنامج البريد عندك، دوس إرسال وخلاص.",
           sendAnother: "إرسال رسالة أخرى"
         }
       },
@@ -200,21 +186,21 @@ window.PORTFOLIO_DATA = {
         greeting: "Hello, I'm",
         name: "Mina Talaat",
         roles: [
-          "Full-Stack Software Developer",
-          "Web & Mobile App Engineer",
-          "Interactive UI & 3D WebGL Builder"
+          "MIS Student",
+          "Web Apps & Browser Games",
+          "Learning Python & Databases"
         ],
         summary:
-          "I design and engineer calm, fast, and well-structured digital products — combining clean software architecture with tactile, purposeful interactions across web, mobile, and desktop.",
+          "I build web apps and browser games, using AI-assisted development to turn ideas into working products. I'm studying Management Information Systems and growing my skills in Python and databases.",
         ctaPrimary: "Explore Work",
         ctaSecondary: "Get in Touch",
         cardTitle: "Developer Profile",
         cardStatus: "Current Focus",
-        cardFocus: "High-craft interfaces & cross-platform apps",
+        cardFocus: "Web apps & browser games",
         stats: [
-          { value: "3+", label: "Years Experience" },
-          { value: "18+", label: "Shipped Builds" },
-          { value: "99%", label: "Detail Obsession" }
+          { value: "2", label: "Live Projects" },
+          { value: "MIS", label: "Major" },
+          { value: "2027", label: "Graduating" }
         ]
       },
       about: {
@@ -223,22 +209,13 @@ window.PORTFOLIO_DATA = {
         lead:
           "I believe great software doesn't shout for attention — it feels effortless through clean structure, responsive speed, and quiet attention to detail.",
         paragraphs: [
-          "I build modern web applications, cross-platform Flutter experiences, and interactive desktop tools, alongside a deep interest in lightweight 3D WebGL scenes and synthesized browser audio.",
-          "Across every project, I prioritize maintainable code, accessible typography, and seamless bilingual Arabic (RTL) and English (LTR) experiences."
+          "I build web apps and browser games, and I'm working through a clear plan in Python and databases up to graduation.",
+          "I use AI tools to build, but I try to understand what happens inside the code rather than just asking and shipping. Every project grows with me: the first version is simple, then I add one new thing each round."
         ],
         highlights: [
-          {
-            title: "Clean Architecture",
-            desc: "Modular, readable code built to evolve smoothly over time."
-          },
-          {
-            title: "Tactile Calm Motion",
-            desc: "Subtle transitions and crisp feedback on every hover and click."
-          },
-          {
-            title: "Cross-Platform",
-            desc: "Cohesive delivery across modern browsers, Android, and desktop."
-          }
+          { title: "Always learning", desc: "Start from the basics and grow the project one step at a time." },
+          { title: "Tidy interfaces", desc: "Clean, fast, and readable on mobile." },
+          { title: "Work you can try", desc: "Live projects you can open and use yourself." }
         ]
       },
       skills: {
@@ -248,33 +225,29 @@ window.PORTFOLIO_DATA = {
         groups: [
           {
             id: "web",
-            title: "Web & Frontend Engineering",
+            title: "Web Development",
             items: [
-              { name: "HTML5 / CSS3", level: "Advanced", note: "Responsive layouts, CSS Grid/Flex, and native RTL/LTR support" },
-              { name: "JavaScript (ES6+)", level: "Advanced", note: "Clean interactive state, observers, and zero-bloat DOM craft" },
-              { name: "TypeScript", level: "Advanced", note: "Type-safe architecture for scalable web applications" },
-              { name: "React / Next.js", level: "Advanced", note: "Fast component-driven interfaces and SSR architectures" },
-              { name: "PWA & Service Workers", level: "Advanced", note: "Offline-first caching and installable web experiences" }
+              { name: "HTML5 / CSS3", level: "Intermediate", note: "Responsive layouts with Arabic and English support" },
+              { name: "JavaScript (ES6+)", level: "Beginner", note: "Core interactions and hands-on project edits" },
+              { name: "Git & GitHub", level: "Beginner", note: "Versioning projects and publishing this site" }
             ]
           },
           {
-            id: "mobile",
-            title: "Mobile & Desktop",
+            id: "prog",
+            title: "Programming & Data",
             items: [
-              { name: "Flutter & Dart", level: "Advanced", note: "Smooth cross-platform mobile and desktop applications" },
-              { name: "Python", level: "Advanced", note: "REST API servers, automation scripts, and desktop launchers" },
-              { name: "C# / .NET", level: "Intermediate", note: "Native Windows launchers and custom desktop installers" },
-              { name: "Android Packaging", level: "Intermediate", note: "Mobile-ready builds with touch & haptic-friendly controls" }
+              { name: "Python", level: "Beginner", note: "Variables, conditions, loops, and lists" },
+              { name: "SQL", level: "Learning", note: "Next step after Python" },
+              { name: "Microsoft Excel", level: "Beginner", note: "Tables and core functions" }
             ]
           },
           {
-            id: "interactive",
-            title: "Graphics & Motion",
+            id: "ai",
+            title: "AI Tooling",
             items: [
-              { name: "Three.js & WebGL", level: "Advanced", note: "Real-time 3D scenes, dynamic lighting, and camera rigs" },
-              { name: "HTML5 Canvas", level: "Advanced", note: "Particle systems and fluid 60fps rendering loops" },
-              { name: "Web Audio API", level: "Advanced", note: "Procedural sound synthesis without heavy audio assets" },
-              { name: "UI Motion Design", level: "Advanced", note: "GPU-friendly easing curves that respect reduced motion" }
+              { name: "Google AI Studio", level: "Intermediate", note: "Building and iterating a 3D browser racing game" },
+              { name: "Google Antigravity", level: "Beginner", note: "Built this portfolio with it" },
+              { name: "Prompt Engineering", level: "Intermediate", note: "Describing the goal clearly and reviewing the output step by step" }
             ]
           }
         ]
@@ -286,7 +259,7 @@ window.PORTFOLIO_DATA = {
         filters: [
           { id: "all", label: "All" },
           { id: "web", label: "Web & PWA" },
-          { id: "mobile", label: "Mobile & Desktop" },
+          { id: "mobile", label: "Mobile" },
           { id: "games", label: "3D & Games" }
         ],
         viewDetails: "Project Details",
@@ -301,25 +274,25 @@ window.PORTFOLIO_DATA = {
         title: "Hands-on engineering progression",
         items: [
           {
-            period: "2025 — Present",
-            role: "Independent Software Developer (Full-Stack & Mobile)",
-            place: "Freelance & Product Builds",
+            period: "2023 — Now",
+            role: "Management Information Systems Student",
+            place: "Al-Alsun Higher Institute — Cairo",
             summary:
-              "Architecting responsive web apps, Flutter tools, and interactive desktop experiences using Python, modern JavaScript, and WebGL."
+              "Studying MIS, and putting what I learn into real projects instead of keeping it theoretical."
           },
           {
-            period: "2024 — 2025",
-            role: "Interactive Web & PWA Builder",
-            place: "Browser & Offline-First Apps",
+            period: "2026",
+            role: "First published project — City Rush",
+            place: "Personal project",
             summary:
-              "Engineered installable PWAs with Service Workers, Canvas particle engines, Three.js 3D scenes, and procedural Web Audio synthesizers."
+              "A 3D browser racing game that runs on mobile and desktop, built and iterated with AI tools and still growing."
           },
           {
-            period: "2023 — 2024",
-            role: "Desktop Utilities & Foundations",
-            place: "Local Systems & Tooling",
+            period: "2026 — Now",
+            role: "Learning Python & Databases",
+            place: "Self-taught",
             summary:
-              "Built Python local servers, JSON persistence layers, and C# Windows installers with clean user-facing launchers."
+              "Started with Python fundamentals (variables, conditions, loops, lists), with SQL next, on a clear plan up to graduation."
           }
         ]
       },
@@ -339,8 +312,8 @@ window.PORTFOLIO_DATA = {
           messagePlaceholder: "Tell me briefly about your project or inquiry...",
           submit: "Send Message",
           sending: "Sending...",
-          sentTitle: "Message received!",
-          sentDesc: "Thank you for reaching out. I'll get back to you shortly.",
+          sentTitle: "One more step",
+          sentDesc: "Your mail app should open with the message ready. Just hit send.",
           sendAnother: "Send another message"
         }
       },
@@ -353,154 +326,80 @@ window.PORTFOLIO_DATA = {
 
   projects: [
     {
-      id: "car-race-3d",
+      id: "city-rush",
       categories: ["games", "web", "mobile"],
+      coverImage: "images/cityrush-cover.jpg",
       accent: "#2dd4bf",
       themeType: "3d",
       year: "2026",
-      platform: "WebGL • Python • Android",
-      repoUrl: "",
-      stack: ["Python", "Three.js", "WebGL", "Web Audio API", "Android", "PWA"],
+      platform: "Web • Mobile Browser",
+      repoUrl: "https://city-rush-street-mina-tal3at-3d.ai.studio/",
+      stack: ["HTML", "CSS", "TypeScript", "Google AI Studio"],
       ar: {
-        categoryLabel: "ثلاثي الأبعاد • ويب • أندرويد",
-        title: "Car Race 3D — محرك سباقات ثلاثي الأبعاد",
+        categoryLabel: "لعبة ويب ثلاثية الأبعاد",
+        title: "City Rush — لعبة سباق ثلاثية الأبعاد",
         shortDesc:
-          "لعبة سباق ثلاثية الأبعاد متكاملة تعمل على المتصفح، الكمبيوتر، والهاتف مع ذكاء اصطناعي للمنافسين وورشة تعديل تفاعلية.",
+          "لعبة سباق بتفتح من المتصفح على الموبايل والكمبيوتر، فيها خرائط وأوضاع لعب متعددة وعربية BMW M4.",
         longDesc:
-          "مشروع هندسي يجمع بين خادم Python خلفي ومحرك رسوميات Three.js في الواجهة الأمامية. يدعم اللعب المزدوج بلوحة المفاتيح على الكمبيوتر أو بدائرة تحكم لمسية مخصصة للهاتف عبر الشبكة المحلية، مع محرك أصوات تخليقي بالكامل.",
+          "بنيتها وطوّرتها بأدوات الذكاء الاصطناعي، وكل تحديث بيضيف خرائط وأوضاع جديدة. اللعبة شغالة من اللينك مباشرة من غير تحميل.",
         features: [
-          "صالة عرض 3D بزاوية 360 درجة لتخصيص 5 سيارات وترقية أدائها",
-          "ذكاء اصطناعي للمنافسين مع تجاوز الحارات وتأثير تيار الهواء (Drafting)",
-          "محرك صوتي برمجي عبر Web Audio API لأصوات المحرك والنيترو والإطارات",
-          "دعم أوضاع لعب متعددة مع وضع عشوائي وتخزين التقدم محلياً في JSON"
+          "خرائط وأوضاع سباق متعددة",
+          "عربية BMW M4 بتصميم ثلاثي الأبعاد",
+          "شغالة على الموبايل من المتصفح",
+          "تحديثات مستمرة على نفس اللينك"
         ]
       },
       en: {
-        categoryLabel: "3D • Web • Android",
-        title: "Car Race 3D — Cross-Platform Racing Engine",
+        categoryLabel: "3D Browser Game",
+        title: "City Rush — 3D Racing Game",
         shortDesc:
-          "A full 3D racing experience running across PC, web browsers, and mobile with AI opponents, nitro physics, and an interactive 3D garage.",
+          "A browser racing game that runs on mobile and desktop, with multiple maps and race modes built around a BMW M4.",
         longDesc:
-          "An end-to-end build pairing a Python REST server with a Three.js & WebGL frontend. Features dual input modes (keyboard on desktop, virtual drag circle on mobile over local Wi-Fi) and a procedural Web Audio synthesizer.",
+          "Built and iterated with AI tools, adding new maps and modes with each update. It plays straight from the link with nothing to install.",
         features: [
-          "360° 3D turntable garage to customize and upgrade 5 distinct vehicles",
-          "AI racing opponents with lane switching and slipstream drafting physics",
-          "Zero-asset procedural sound synthesizer built with the Web Audio API",
-          "Multiple race modes, dynamic weather presets, and local JSON persistence"
+          "Multiple maps and race modes",
+          "3D BMW M4",
+          "Playable on mobile browsers",
+          "Ongoing updates on the same link"
         ]
       }
     },
     {
-      id: "snake-neo-pwa",
-      categories: ["web", "mobile", "games"],
+      id: "snake-neo",
+      categories: ["games", "web"],
+      coverImage: "images/snake-cover.jpg",
       accent: "#38bdf8",
       themeType: "pwa",
       year: "2026",
-      platform: "PWA • Web Canvas • Windows",
+      platform: "Web",
       repoUrl: "",
-      stack: ["HTML5 Canvas", "JavaScript", "PWA", "Service Worker", "C#"],
+      stack: ["HTML5 Canvas", "JavaScript"],
       ar: {
-        categoryLabel: "تطبيق ويب PWA • سطح مكتب",
-        title: "Modern Snake Neo — تجربة أركيد وتثبيت أصلي",
+        categoryLabel: "لعبة ويب",
+        title: "Snake Neo — لعبة الثعبان",
         shortDesc:
-          "تطبيق ويب تقدمي (PWA) مع نظام جسيمات ناعم ومؤثرات صوتية مدمجة ومثبت أصلي لنظام ويندوز بلغة C#.",
+          "نسخة حديثة من لعبة الثعبان الكلاسيكية بالمتصفح، بتحكم بسيط وسرعة بتزيد مع كل أكل.",
         longDesc:
-          "إعادة تصور هادئة وعصرية للعبة الكلاسيكية باستخدام HTML5 Canvas بسرعة 60 إطاراً في الثانية، مع دعم التثبيت المباشر على المتصفح والعمل بدون إنترنت عبر Service Worker بالإضافة إلى حزمة تشغيل مستقلة لسطح المكتب.",
+          "لعبة صغيرة بنيتها عشان أتدرب على منطق الحركة والاصطدام بالكود، وبتكبر معايا كل مرة أضيف فيها حاجة جديدة.",
         features: [
-          "محرك جسيمات (Particles) وتأثيرات بصرية ناعمة على Canvas",
-          "تطبيق PWA كامل مع manifest و Service Worker للعمل دون اتصال",
-          "مشغّل ومثبّت مخصص لسطح مكتب ويندوز مكتوب بلغة C#",
-          "نظام صوتي تفاعلي خفيف وسريع الاستجابة"
+          "تحكم بالكيبورد واللمس",
+          "سرعة بتزيد مع النقاط",
+          "نهاية اللعبة عند الاصطدام",
+          "شغالة على الموبايل والكمبيوتر"
         ]
       },
       en: {
-        categoryLabel: "PWA • Desktop Utility",
-        title: "Modern Snake Neo — Offline PWA & Desktop App",
+        categoryLabel: "Browser Game",
+        title: "Snake Neo",
         shortDesc:
-          "An installable Progressive Web App featuring a 60fps Canvas particle engine, synthesized audio, and a native C# Windows installer.",
+          "A modern take on classic Snake in the browser, with simple controls and speed that rises as you eat.",
         longDesc:
-          "A modern re-engineering of the classic arcade experience with smooth HTML5 Canvas rendering, offline-first Service Worker caching, and custom C# desktop launcher and setup executables.",
+          "A small game I built to practise movement and collision logic, growing with each feature I add.",
         features: [
-          "Fluid 60fps HTML5 Canvas rendering with custom particle effects",
-          "Full offline-ready Progressive Web App (PWA) with install prompt",
-          "Custom C# desktop launcher and Windows installer workflow",
-          "Lightweight synthesized audio feedback with instant mute toggle"
-        ]
-      }
-    },
-    {
-      id: "flutter-mobile-suite",
-      categories: ["mobile"],
-      accent: "#818cf8",
-      themeType: "mobile",
-      year: "2026",
-      platform: "Android • iOS • Cross-Platform",
-      repoUrl: "",
-      stack: ["Flutter", "Dart", "Material Design", "State Management"],
-      ar: {
-        categoryLabel: "تطبيق موبايل • Flutter",
-        title: "Cross-Platform Mobile App — تطبيق موبايل بـ Flutter",
-        shortDesc:
-          "تطبيق هاتف متعدد المنصات مبني بإطار Flutter لتقديم أداء قريب من الأصلي وحركات انتقال سلسة.",
-        longDesc:
-          "مشروع يركز على بناء تجربة هاتف موحدة تعمل بسلاسة على Android و iOS من قاعدة شيفرة واحدة باستخدام Dart و Flutter، مع تصميم متوازن وتنظيم واضح للمكونات.",
-        features: [
-          "واجهة مستخدم متجاوبة تتكيف مع مختلف مقاسات الشاشات",
-          "حركات انتقال ناعمة واستجابة فورية للمس والسحب",
-          "فصل واضح لمنطق التطبيق عن طبقة العرض (Clean UI Layer)",
-          "جاهز للتوسع وربطه بخدمات API خارجية"
-        ]
-      },
-      en: {
-        categoryLabel: "Mobile App • Flutter",
-        title: "Cross-Platform Mobile App — Flutter Experience",
-        shortDesc:
-          "A smooth cross-platform mobile application built with Flutter and Dart focusing on native-like transitions and clean layout.",
-        longDesc:
-          "Focused on delivering a unified mobile experience across Android and iOS from a single Dart codebase, featuring adaptive layouts, gesture responsiveness, and modular widget architecture.",
-        features: [
-          "Adaptive layouts tailored for multiple smartphone screen densities",
-          "Fluid page transitions and tactile touch interaction feedback",
-          "Clean separation between business logic and presentation widgets",
-          "Structured architecture ready for REST or GraphQL API integration"
-        ]
-      }
-    },
-    {
-      id: "calm-workspace-dashboard",
-      categories: ["web"],
-      accent: "#a78bfa",
-      themeType: "web",
-      year: "2025",
-      platform: "Web SaaS • Responsive UI",
-      repoUrl: "",
-      stack: ["React", "TypeScript", "Tailwind CSS", "REST API"],
-      ar: {
-        categoryLabel: "تطبيق ويب • لوحة تحكم",
-        title: "Pulse Board — لوحة تحكم وإدارة مشاريع هادئة",
-        shortDesc:
-          "واجهة ويب لإدارة المهام والبيانات التحليلية بتصميم بسيط يدعم الوضع الداكن والفاتح واللغتين العربية والإنجليزية.",
-        longDesc:
-          "نموذج تطبيقي متكامل للوحات التحكم الحديثة، يركز على الوضوح البصري وتقليل التشتت عبر بطاقات منظمة، فلاتر فورية، واختصارات لوحة المفاتيح لإنجاز العمل بسرعة.",
-        features: [
-          "تبديل فوري بين الوضعين الداكن والفاتح وتغيير اتجاه RTL/LTR",
-          "تصفية وبحث لحظي داخل الجداول والبطاقات بدون إعادة تحميل",
-          "مؤشرات أداء واضحة وتصميم منظم يحافظ على راحة العين",
-          "تجربة متجاوبة بالكامل على الحاسوب والتابلت والهاتف"
-        ]
-      },
-      en: {
-        categoryLabel: "Web App • Dashboard UI",
-        title: "Pulse Board — Calm SaaS Workspace Dashboard",
-        shortDesc:
-          "A distraction-free analytics and task workspace featuring instant filtering, dark/light themes, and full bilingual RTL/LTR support.",
-        longDesc:
-          "A clean SaaS interface blueprint designed around visual calm and clarity—combining crisp typography, organized card hierarchies, instant client-side filtering, and responsive navigation.",
-        features: [
-          "Instant Dark/Light theme switching with full RTL and LTR parity",
-          "Zero-reload search and category filtering across workspace items",
-          "Structured data hierarchy designed to minimize visual fatigue",
-          "Fully responsive layout across desktop, tablet, and mobile"
+          "Keyboard and touch controls",
+          "Speed increases with score",
+          "Game over on collision",
+          "Runs on mobile and desktop"
         ]
       }
     }

@@ -328,7 +328,7 @@
           data-categories="${proj.categories.join(",")}"
         >
           <div class="project-thumb">
-            ${projectIllustration(proj.themeType, proj.accent)}
+            ${proj.coverImage ? `<img class="project-cover" src="${proj.coverImage}" alt="${content.title}" loading="lazy" />` : projectIllustration(proj.themeType, proj.accent)}
             <span class="project-year mono">${proj.year}</span>
           </div>
           <div class="project-body">
@@ -337,10 +337,11 @@
             <p class="project-desc">${content.shortDesc}</p>
             <div class="project-footer">
               <div class="project-tags">${visibleTags}</div>
-              <span class="project-more">
-                <span>${dict.projects.viewDetails}</span>
-                <span aria-hidden="true">${lang === "ar" ? "←" : "→"}</span>
-              </span>
+              ${
+                proj.repoUrl
+                  ? `<a class="project-live" href="${proj.repoUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${lang === "ar" ? "افتح المشروع" : "Open live"}<span aria-hidden="true">${lang === "ar" ? "↖" : "↗"}</span></a>`
+                  : `<span class="project-more"><span>${dict.projects.viewDetails}</span><span aria-hidden="true">${lang === "ar" ? "←" : "→"}</span></span>`
+              }
             </div>
           </div>
         </article>`;
@@ -436,7 +437,9 @@
 
     els.modalMeta.textContent = `${content.categoryLabel} • ${proj.year}`;
     els.modalTitle.textContent = content.title;
-    els.modalPreview.innerHTML = projectIllustration(proj.themeType, proj.accent);
+    els.modalPreview.innerHTML = proj.coverImage
+      ? `<img class="project-cover" src="${proj.coverImage}" alt="" />`
+      : projectIllustration(proj.themeType, proj.accent);
     els.modalDesc.textContent = content.longDesc;
     els.modalFeatures.innerHTML = content.features.map((f) => `<li>${f}</li>`).join("");
     els.modalStack.innerHTML = proj.stack.map((t) => `<span class="tag">${t}</span>`).join("");
@@ -683,6 +686,14 @@
       const formDict = DATA.i18n[state.lang].contact.form;
       els.submitBtn.disabled = true;
       els.submitBtnText.textContent = formDict.sending;
+
+      const name = els.inputName.value.trim();
+      const email = els.inputEmail.value.trim();
+      const message = els.inputMessage.value.trim();
+      const subject = encodeURIComponent("Portfolio — " + name);
+      const body = encodeURIComponent(message + "\n\n— " + name + "\n" + email);
+      window.location.href =
+        "mailto:" + DATA.profile.email + "?subject=" + subject + "&body=" + body;
 
       setTimeout(() => {
         els.formFields.hidden = true;
