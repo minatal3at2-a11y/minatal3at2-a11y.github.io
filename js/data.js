@@ -17,7 +17,7 @@ window.PORTFOLIO_DATA = {
       en: "Available for new projects & roles"
     },
     socials: [
-      { name: "GitHub", url: "https://github.com/", icon: "github" },
+      { name: "GitHub", url: "https://github.com/minatal3at2-a11y", icon: "github" },
       { name: "LinkedIn", url: "https://linkedin.com/", icon: "linkedin" },
       { name: "X / Twitter", url: "https://x.com/", icon: "twitter" }
     ]
