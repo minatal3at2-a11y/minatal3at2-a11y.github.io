@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="مينا طلعت — مطور برمجيات وتطبيقات ويب وموبايل | Mina Talaat — Software, Web & Mobile Developer" />
+  <meta name="theme-color" content="#0b0f14" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="مينا طلعت | مطور برمجيات وتطبيقات ويب وموبايل" />
+  <meta property="og:description" content="معرض أعمال مينا طلعت — تطوير تطبيقات الويب والموبايل والواجهات التفاعلية." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Mina Talaat | Software, Web & Mobile Developer" />
+  <meta name="twitter:description" content="Calm, structured digital products across web, mobile, and desktop." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <title>مينا طلعت | مطور برمجيات وتطبيقات ويب وموبايل</title>
+
+  <!-- Google Fonts: Calm geometric typography for Arabic & English + Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Subtle Ambient Cursor Spotlight (Desktop) -->
+  <div class="ambient-glow" id="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Quiet Grid Background Texture -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand interactive-press" aria-label="Home">
+        <span class="brand__mark" id="brand-mark">MT.</span>
+        <span class="brand__dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">نبذة عني</a>
+        <a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">المهارات</a>
+        <a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">الأعمال</a>
+        <a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">الخبرات</a>
+        <a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">تواصل معي</a>
+      </nav>
+
+      <div class="header-controls">
+        <!-- Language Toggle -->
+        <button
+          type="button"
+          id="lang-toggle"
+          class="control-btn interactive-press"
+          aria-label="Switch Language"
+          title="تغيير اللغة / Switch Language"
+        >
+          <span class="control-btn__icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </span>
+          <span id="lang-label" class="mono">EN</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button
+          type="button"
+          id="theme-toggle"
+          class="control-btn control-btn--icon interactive-press"
+          aria-label="Toggle Color Theme"
+          title="تبديل المظهر / Toggle Theme"
+        >
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          class="control-btn control-btn--icon mobile-only interactive-press"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="container mobile-drawer__inner">
+        <a href="#about" class="mobile-nav-link" data-i18n="nav.about">نبذة عني</a>
+        <a href="#skills" class="mobile-nav-link" data-i18n="nav.skills">المهارات</a>
+        <a href="#projects" class="mobile-nav-link" data-i18n="nav.projects">الأعمال</a>
+        <a href="#experience" class="mobile-nav-link" data-i18n="nav.experience">الخبرات</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">تواصل معي</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal" data-delay="0">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span id="availability-text">متاح لمشاريع جديدة وفرص عمل</span>
+          </div>
+
+          <p class="hero-greeting reveal" data-delay="80" data-i18n="hero.greeting">أهلاً بك، أنا</p>
+          <h1 class="hero-title reveal" data-delay="140" id="hero-name">مينا طلعت</h1>
+
+          <div class="hero-role-wrap reveal" data-delay="200">
+            <span class="hero-role-prefix" dir="ltr" aria-hidden="true">&gt;_</span>
+            <span class="hero-role" id="hero-role-text">مطور برمجيات متكامل (Full-Stack)</span>
+          </div>
+
+          <p class="hero-summary reveal" data-delay="260" data-i18n="hero.summary">
+            أصمّم وأبني منتجات رقمية هادئة، سريعة، ومرتبة — تجمع بين هندسة البرمجيات الدقيقة وتفاصيل التفاعل السلسة على الويب، الموبايل، وسطح المكتب.
+          </p>
+
+          <div class="hero-actions reveal" data-delay="320">
+            <a href="#projects" class="btn btn-primary magnetic interactive-press ripple-host">
+              <span data-i18n="hero.ctaPrimary">استعرض أعمالي</span>
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary magnetic interactive-press ripple-host" data-i18n="hero.ctaSecondary">
+              تواصل معي
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Calm Developer Profile Card (3D Tilt + Spotlight) -->
+        <div class="hero-visual reveal" data-delay="220">
+          <div class="profile-card spotlight-card tilt-card" id="hero-tilt-card">
+            <div class="profile-card__header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mono profile-card__title" data-i18n="hero.cardTitle">ملف المطور</span>
+            </div>
+
+            <div class="profile-card__body">
+              <div class="code-snippet mono" dir="ltr">
+                <div class="code-line"><span class="c-muted">const</span> <span class="c-accent">developer</span> = {</div>
+                <div class="code-line indent"><span class="c-key">name</span>: <span class="c-str" id="code-name">"Mina Talaat"</span>,</div>
+                <div class="code-line indent"><span class="c-key">craft</span>: [<span class="c-str">"Web"</span>, <span class="c-str">"Flutter"</span>, <span class="c-str">"3D"</span>],</div>
+                <div class="code-line indent"><span class="c-key">mindset</span>: <span class="c-str">"Calm &amp; Structured"</span>,</div>
+                <div class="code-line indent"><span class="c-key">location</span>: <span class="c-str" id="code-location">"Cairo, Egypt"</span></div>
+                <div class="code-line">};</div>
+              </div>
+
+              <div class="focus-banner">
+                <span class="focus-banner__label" data-i18n="hero.cardStatus">تركيز حالي</span>
+                <span class="focus-banner__value" data-i18n="hero.cardFocus">بناء واجهات وتطبيقات عالية الأداء</span>
+              </div>
+
+              <div class="stats-row" id="hero-stats">
+                <!-- Populated dynamically from data.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow mono" data-i18n="about.eyebrow">01 / نبذة عني</span>
+          <h2 class="section-title" data-i18n="about.title">أحوّل الأفكار المعقدة إلى برمجيات بسيطة وواضحة</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal" data-delay="80">
+            <p class="about-lead" data-i18n="about.lead"></p>
+            <div id="about-paragraphs" class="about-paragraphs"></div>
+          </div>
+
+          <div class="about-highlights" id="about-highlights">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow mono" data-i18n="skills.eyebrow">02 / القدرات التقنية</span>
+          <h2 class="section-title" data-i18n="skills.title">الأدوات والتقنيات التي أعتمد عليها</h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle">اختر أي تقنية لاستكشاف تفاصيل استخدامها في مشاريعي.</p>
+        </div>
+
+        <!-- Interactive Skill Detail Bar -->
+        <div class="skill-inspector spotlight-card reveal" id="skill-inspector" aria-live="polite">
+          <div class="skill-inspector__badge mono" id="skill-inspector-level">—</div>
+          <div class="skill-inspector__content">
+            <strong id="skill-inspector-name">HTML5 / CSS3</strong>
+            <p id="skill-inspector-note"></p>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow mono" data-i18n="projects.eyebrow">03 / مختارات من أعمالي</span>
+          <h2 class="section-title" data-i18n="projects.title">مشاريع مبنية بعناية وشغف</h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle">اضغط على أي مشروع لعرض التفاصيل المعمارية والمميزات التقنية.</p>
+        </div>
+
+        <!-- Filter Tabs with Smooth Indicator -->
+        <div class="filter-bar reveal" id="project-filters" role="tablist" aria-label="Project Categories">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow mono" data-i18n="experience.eyebrow">04 / المسار والخبرة</span>
+          <h2 class="section-title" data-i18n="experience.title">خطوات عملية في بناء البرمجيات</h2>
+        </div>
+
+        <div class="timeline" id="experience-timeline">
+          <div class="timeline__track" aria-hidden="true">
+            <div class="timeline__progress" id="timeline-progress"></div>
+          </div>
+          <div class="timeline__items" id="timeline-items">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card spotlight-card reveal">
+          <div class="contact-info">
+            <span class="eyebrow mono" data-i18n="contact.eyebrow">05 / تواصل معي</span>
+            <h2 class="section-title" data-i18n="contact.title">لنصنع شيئاً مميزاً وهادئاً معاً</h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle"></p>
+
+            <div class="contact-direct">
+              <button type="button" id="copy-email-btn" class="email-chip interactive-press ripple-host">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span class="mono" id="email-display">mina.tal3at@example.com</span>
+                <span class="email-chip__action" data-i18n="contact.copyEmail">نسخ البريد الإلكتروني</span>
+              </button>
+
+              <div class="social-links" id="social-links">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-fields" id="form-fields">
+              <div class="field">
+                <label for="input-name" data-i18n="contact.form.nameLabel">الاسم</label>
+                <input type="text" id="input-name" name="name" required autocomplete="name" />
+              </div>
+
+              <div class="field">
+                <label for="input-email" data-i18n="contact.form.emailLabel">البريد الإلكتروني</label>
+                <input type="email" id="input-email" name="email" required autocomplete="email" />
+              </div>
+
+              <div class="field">
+                <label for="input-message" data-i18n="contact.form.messageLabel">تفاصيل الرسالة</label>
+                <textarea id="input-message" name="message" rows="4" required></textarea>
+              </div>
+
+              <button type="submit" id="submit-btn" class="btn btn-primary btn-full magnetic interactive-press ripple-host">
+                <span id="submit-btn-text" data-i18n="contact.form.submit">إرسال الرسالة</span>
+              </button>
+            </div>
+
+            <div class="form-success" id="form-success" hidden>
+              <div class="form-success__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <h3 data-i18n="contact.form.sentTitle">تم استلام رسالتك!</h3>
+              <p data-i18n="contact.form.sentDesc">شكراً لتواصلك، سأرد عليك في أقرب وقت ممكن.</p>
+              <button type="button" id="reset-form-btn" class="btn btn-secondary interactive-press" data-i18n="contact.form.sendAnother">
+                إرسال رسالة أخرى
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        <span class="mono" id="footer-year"></span> • <span id="footer-name">مينا طلعت</span> — <span data-i18n="footer.rights">صُمّم وبُني بعناية وهدوء.</span>
+      </p>
+      <a href="#top" class="back-top interactive-press" data-i18n="footer.backToTop">العودة للأعلى</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog spotlight-card" id="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono modal-meta" id="modal-meta"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="control-btn control-btn--icon interactive-press" id="modal-close-btn" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-preview" id="modal-preview" aria-hidden="true"></div>
+
+      <p class="modal-desc" id="modal-desc"></p>
+
+      <div class="modal-section">
+        <h4 data-i18n="projects.modalFeatures">أبرز المميزات</h4>
+        <ul class="modal-features" id="modal-features"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4 data-i18n="projects.modalStack">التقنيات المستخدمة</h4>
+        <div class="modal-tags" id="modal-stack"></div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-path">
+          <span class="modal-path__label" data-i18n="projects.modalPlatform">بيئة التشغيل</span>
+          <code class="mono" id="modal-platform" dir="ltr"></code>
+        </div>
+        <div style="display:flex;gap:0.6rem;align-items:center;">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary interactive-press" id="modal-repo-link" hidden>
+            <span data-i18n="projects.modalOpenLink">عرض المشروع</span>
+          </a>
+          <button type="button" class="btn btn-secondary interactive-press" id="modal-footer-close" data-i18n="projects.modalClose">إغلاق</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Calm Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
