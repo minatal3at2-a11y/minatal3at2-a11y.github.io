@@ -1560,3 +1560,4 @@ html[dir="rtl"] .btn-primary:hover .btn-arrow {
   background: var(--accent-border);
   transform: translateY(-1px);
 }
+[hidden] { display: none !important; }
